@@ -7,6 +7,18 @@ redirect_from:
   - /md/
   - /markdown.html
 ---
+* (2026/11), one paper on adaptive frame sampling and token allocation for video LLMs (ASA-Prune) is accepted to **AAAI 2027**.
+
+* (2026/10), I will be serving as an **Area Chair** for **ICML 2027**.
+
+* (2026/09), one paper on low-bit quantization for large vision-language models (SplitQ) is accepted to **NeurIPS 2026**.
+
+* (2026/06), one paper on efficient video reasoning segmentation with spatiotemporal aggregation and compression (STAC) is accepted to **ECCV 2026**.
+
+* (2026/02), one paper on sound understanding in egocentric videos (EgoSound) is accepted to **CVPR 2026** as a *highlight* paper.
+
+* (2026/01), one paper on egocentric vision understanding at night (EgoNight) is accepted to **ICLR 2026**.
+
 * (2025/09), one paper on exploiting SAM2 for camfoulaged video understanding is accepted to **NeurIPS 2025**.
 
 * (2025/08), I will be serving as an **Area Chair** for **ICLR 2026**.
